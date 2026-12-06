@@ -38,6 +38,12 @@ lull --version
 
 The table labels are in Vietnamese.
 
+## Licence
+
+lull is free to use, personal or commercial, and may be shared as the unmodified release archives.
+See [LICENSE](LICENSE). It includes third-party software under its own licences:
+[THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES). Both files are also inside every release archive.
+
 ## Feedback
 
 Open an issue in this repository.

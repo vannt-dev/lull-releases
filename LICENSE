@@ -1,0 +1,23 @@
+lull - binary licence
+
+Copyright (c) 2026 Van Nguyen. All rights reserved.
+
+This licence covers the lull program as released in binary form at
+https://github.com/vannt-dev/lull-releases. The source code is not published and is not covered.
+
+1. Use. You may use lull free of charge, for any purpose, personal or commercial, on any number of
+   machines.
+
+2. Sharing. You may copy and redistribute lull only as the unmodified archives from the releases
+   page, including this LICENSE and the THIRD_PARTY_NOTICES file.
+
+3. No changes. You may not modify the binary or distribute modified versions of it.
+
+4. Third-party parts. lull includes software by others, listed in THIRD_PARTY_NOTICES. Those parts
+   are covered by their own licences, and nothing here limits what those licences allow.
+
+5. No warranty. LULL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR
+   OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+   CONNECTION WITH LULL OR THE USE OR OTHER DEALINGS IN LULL.
